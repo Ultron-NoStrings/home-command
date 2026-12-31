@@ -1,0 +1,27 @@
+# Gradle / build output
+.gradle/
+build/
+app/build/
+.kotlin/
+
+# Local configuration and secrets (never commit)
+local.properties
+*.key
+.*_key
+*.pem
+*.crt
+*.p12
+*.pfx
+*.jks
+*.keystore
+app/src/main/res/raw/lutron_*
+
+# Build artifacts
+*.apk
+*.aab
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+captures/

@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.HomeCommand" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/hc_bg</item>
+        <item name="android:statusBarColor">@color/hc_bg</item>
+        <item name="android:navigationBarColor">@color/hc_bg</item>
+    </style>
+</resources>

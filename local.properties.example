@@ -1,0 +1,34 @@
+# Copy this file to local.properties and fill in your own values.
+# local.properties is gitignored and must never be committed.
+# Every value below is optional: anything left out falls back to the placeholder shown,
+# and device addresses and keys can also be changed later in the app's Settings screen.
+
+# Path to your Android SDK
+sdk.dir=/path/to/Android/Sdk
+
+# ---- Device addresses on your home LAN (placeholders) ----
+UDM_HOST=192.168.1.10
+HUE_HOST=192.168.1.20
+DENON_HOST=192.168.1.30
+HARMONY_HOST=192.168.1.40
+LUTRON_HOST=192.168.1.50
+LG_HOST=192.168.1.60
+
+# ---- Credentials (leave blank here; fill in only in your local copy) ----
+# UniFi Protect local API key (Protect -> Settings -> Control Plane -> Integrations)
+PROTECT_API_KEY=
+# Philips Hue Bridge application key (or pair from the app's Settings)
+HUE_APP_KEY=
+# LG webOS paired client key
+LG_CLIENT_KEY=
+# Password of your Lutron LEAP client .p12 file
+LUTRON_P12_PASSWORD=
+
+# ---- LG TV Wake-on-LAN MAC addresses (placeholders) ----
+LG_MAC_WIFI=00:00:00:00:00:00
+LG_MAC_WIRED=00:00:00:00:00:00
+
+# ---- Weather location (Open-Meteo) ----
+WEATHER_LAT=40.7128
+WEATHER_LON=-74.0060
+WEATHER_LABEL=Local
